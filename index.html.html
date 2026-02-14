@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine's 💜</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #8d8b8b, #707070, #6c6a6d);
+        overflow: hidden;
+        text-align: center;
+        position: relative;
+    }
+
+    /* Floating hearts */
+    .heart {
+        position: absolute;
+        color: #c084fc;
+        font-size: 20px;
+        animation: float 8s linear infinite;
+        opacity: 0.7;
+    }
+
+    @keyframes float {
+        0% {
+            transform: translateY(100vh) scale(0.5);
+            opacity: 0;
+        }
+        50% {
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(-10vh) scale(1.2);
+            opacity: 0;
+        }
+    }
+
+    .card {
+        background: rgba(209, 209, 209, 0.85);
+        backdrop-filter: blur(10px);
+        border-radius: 25px;
+        padding: 50px;
+        width: 90%;
+        max-width: 500px;
+        box-shadow: 0 15px 40px rgba(192, 132, 252, 0.3);
+        border: 2px solid #e9d5ff;
+    }
+
+    h1 {
+        font-family: 'Great Vibes', cursive;
+        font-size: 50px;
+        color: #a855f7;
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 16px;
+        color: #6b21a8;
+        margin-bottom: 25px;
+        line-height: 1.6;
+    }
+
+    button {
+        background: linear-gradient(45deg, #c084fc, #a855f7);
+        border: none;
+        padding: 12px 25px;
+        border-radius: 30px;
+        color: white;
+        font-size: 15px;
+        cursor: pointer;
+        transition: 0.3s ease;
+        box-shadow: 0 8px 20px rgba(168, 85, 247, 0.4);
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 25px rgba(168, 85, 247, 0.6);
+    }
+
+    .hidden-message {
+        margin-top: 20px;
+        font-weight: 500;
+        color: #7e22ce;
+        display: none;
+        animation: fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+</style>
+</head>
+<body>
+
+<!-- Floating hearts generator -->
+<script>
+    for (let i = 0; i < 25; i++) {
+        let heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "💜";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+        heart.style.fontSize = (15 + Math.random() * 20) + "px";
+        document.body.appendChild(heart);
+    }
+</script>
+
+<div class="card">
+    <h1>Happy Valentine's Day 🤍</h1>
+    <p>
+        
+    </p>
+    <button onclick="showMessage()">Click Me 💌</button>
+    <div class="hidden-message" id="secret">
+       Happy Valentine's Day mahall, and advance Happy 20th Monthsary mahal koo, I'm so thankful na nagka balikan us baby and sobrang swerte ko sayo. I hope that our love will last til our last breath, may we face all the struggles and challenges together. I'm so thankful for everything that did for me my baby, I will do anything for you to make you feel loved and happy. I will face all your entire family if i have to, just to prove you how much i love you. I LOVE YOU SO MUCH MAHAL KO, MY BABY, MY PRETTY WIFE, MY ELEGANT CARYLL!! MWAAAAA
+    </div>
+</div>
+
+<script>
+    function showMessage() {
+        document.getElementById("secret").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
